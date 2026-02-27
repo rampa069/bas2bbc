@@ -9,7 +9,13 @@ bbc2bas
 *.o
 
 # Test files
-test.bas
-test.bbc
 test*.bas
 test*.bbc
+
+# macOS
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
