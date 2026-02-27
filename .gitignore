@@ -1,0 +1,15 @@
+# Host binaries
+bas2bbc
+bbc2bas
+
+# ESP32 build artifacts
+*.elf
+*.bin
+*.map
+*.o
+
+# Test files
+test.bas
+test.bbc
+test*.bas
+test*.bbc
