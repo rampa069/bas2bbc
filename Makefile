@@ -7,8 +7,8 @@
 #   make clean
 
 # ── Directories ──────────────────────────────────────────────────────
-SDK_DIR := ../esp32-mos/sdk
-INC_DIR := ../esp32-mos/components/mos_api/include
+SDK_DIR := ../agon-lite-v/sdk
+INC_DIR := ../agon-lite-v/components/mos_api/include
 
 # ── Source files ─────────────────────────────────────────────────────
 COMMON_SRC   = bbc_tokenize.c bbc_detokenize.c
@@ -112,9 +112,9 @@ bbc2bas.$(TARGET).elf: $(BBC2BAS_SRC) bbc_tokens.h $(VECTOR_OBJ)
 	@echo "  → $@ ($$(wc -c < $@) bytes)"
 
 # ══════════════════════════════════════════════════════════════════════
-# Install — copy .bin to ../esp32-mos/data/<target>/ for flash_data.sh
+# Install — copy .bin to ../agon-lite-v/data/<target>/ for flash_data.sh
 # ══════════════════════════════════════════════════════════════════════
-DATA_DIR := ../esp32-mos/data
+DATA_DIR := ../agon-lite-v/data
 
 install: esp32s3 esp32p4
 	@mkdir -p $(DATA_DIR)/esp32s3 $(DATA_DIR)/esp32p4

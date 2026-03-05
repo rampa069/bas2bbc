@@ -19,3 +19,6 @@ test*.bbc
 *.swp
 *.swo
 *~
+tmp/
+# Local setup scripts
+setup-github.sh
